@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yvonne Mbabazi | Developer & Designer Portfolio</title>
+  <meta name="description" content="Portfolio of Yvonne Mbabazi - Developer & Designer at Mengo Hospital, Kampala. Crafting digital experiences for healthcare.">
+  <!-- Google Fonts: Modern, readable typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ========== NAVIGATION ========== -->
+  <header class="header" role="banner">
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+      <a href="#" class="nav__logo">YM</a>
+      <ul class="nav__menu">
+        <li><a href="#hero" class="nav__link">Home</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== HERO SECTION ========== -->
+    <section id="hero" class="hero">
+      <div class="hero__content">
+        <p class="hero__greeting" data-animate>Hello, I'm</p>
+        <h1 class="hero__name" data-animate>Yvonne Mbabazi</h1>
+        <p class="hero__tagline" data-animate>Crafting digital experiences for healthcare</p>
+        <p class="hero__description" data-animate>
+          Developer & Designer at <a href="https://mengohospital.org" target="_blank" rel="noopener noreferrer" class="hero__link">Mengo Hospital</a> — Kampala's oldest hospital, on Namirembe Hill. Building web solutions that support patient care and community health.
+        </p>
+        <div class="hero__actions" data-animate>
+          <a href="#projects" class="btn btn--primary">View My Work</a>
+          <a href="#contact" class="btn btn--secondary">Get In Touch</a>
+          <a href="https://wa.me/256776945783" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp" aria-label="Chat on WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero__scroll-indicator">
+        <span class="hero__scroll-text">Scroll</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS SECTION ========== -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section__title" data-animate>Selected Work</h2>
+        <p class="section__subtitle" data-animate>A selection of recent projects I've had the pleasure of working on</p>
+        
+        <div class="projects__grid">
+          <article class="project-card" data-animate>
+            <div class="project-card__image">
+              <div class="project-card__placeholder project-card__placeholder--1"></div>
+            </div>
+            <div class="project-card__content">
+              <span class="project-card__category">Healthcare</span>
+              <h3 class="project-card__title">Mengo Hospital Web</h3>
+              <p class="project-card__description">Contributing to mengohospital.org — helping Uganda's oldest community teaching hospital (since 1897) reach patients with clear, accessible information on services, location, and care.</p>
+              <div class="project-card__tech">
+                <span>HTML/CSS</span>
+                <span>JavaScript</span>
+                <span>Responsive</span>
+              </div>
+              <a href="https://mengohospital.org" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="Visit Mengo Hospital website">View Project →</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-animate>
+            <div class="project-card__image">
+              <div class="project-card__placeholder project-card__placeholder--2"></div>
+            </div>
+            <div class="project-card__content">
+              <span class="project-card__category">Healthcare</span>
+              <h3 class="project-card__title">Patient Information Portal</h3>
+              <p class="project-card__description">Digital solutions for healthcare — appointment info, specialist schedules, and service details to help patients across Kampala and beyond access care at Mengo Hospital.</p>
+              <div class="project-card__tech">
+                <span>HTML/CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a href="https://mengohospital.org" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="View Mengo Hospital services">View Project →</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-animate>
+            <div class="project-card__image">
+              <div class="project-card__placeholder project-card__placeholder--3"></div>
+            </div>
+            <div class="project-card__content">
+              <span class="project-card__category">Community Health</span>
+              <h3 class="project-card__title">Mengo Cares</h3>
+              <p class="project-card__description">Supporting Mengo Hospital's community mission — a faith-based, non-profit teaching hospital on Sir Albert Cook Road, offering surgery, maternity, pediatrics, eye care, and more since 1897.</p>
+              <div class="project-card__tech">
+                <span>Web Design</span>
+                <span>UX</span>
+              </div>
+              <a href="https://mengohospital.org" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="Learn about Mengo Hospital">View Project →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS SECTION ========== -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section__title" data-animate>Tech Stack</h2>
+        <p class="section__subtitle" data-animate>Technologies and tools I work with</p>
+        
+        <div class="skills__grid" data-animate>
+          <div class="skill-card">
+            <span class="skill-card__icon">◆</span>
+            <h3 class="skill-card__title">Frontend</h3>
+            <p class="skill-card__items">HTML, CSS, JavaScript, React, Vue.js</p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-card__icon">◇</span>
+            <h3 class="skill-card__title">Backend</h3>
+            <p class="skill-card__items">Node.js, Python, REST APIs, GraphQL</p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-card__icon">○</span>
+            <h3 class="skill-card__title">Design</h3>
+            <p class="skill-card__items">Figma, Adobe XD, UI/UX, Prototyping</p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-card__icon">▣</span>
+            <h3 class="skill-card__title">Tools</h3>
+            <p class="skill-card__items">Git, npm, Webpack, VS Code</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__image-wrap" data-animate>
+            <div class="about__image"></div>
+          </div>
+          <div class="about__content">
+            <h2 class="section__title" data-animate>About Me</h2>
+            <div class="about__highlight" data-animate>
+              <p><strong>Currently at <a href="https://mengohospital.org" target="_blank" rel="noopener noreferrer" class="about__link">Mengo Hospital</a></strong> — Namirembe Hill, Rubaga, Kampala · Sir Albert Cook Road, P.O. Box 7161</p>
+            </div>
+            <p class="about__text" data-animate>
+              I'm a developer and designer working at Mengo Hospital, Uganda's oldest hospital (founded 1897). I help build and maintain digital experiences that support our community — from the main website to patient-facing tools — so that people across Kampala and beyond can access our services in surgery, maternity, pediatrics, eye care, and more.
+            </p>
+            <p class="about__text" data-animate>
+              Mengo is a private, faith-based, non-profit teaching hospital affiliated with the Church of Uganda and Thomas Jefferson University. I'm proud to use my skills in web design and development to support healthcare that has served Uganda for over a century.
+            </p>
+            <div class="about__stats" data-animate>
+              <div class="about__stat">
+                <span class="about__stat-number">50+</span>
+                <span class="about__stat-label">Projects</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-number">5+</span>
+                <span class="about__stat-label">Years Experience</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-number">30+</span>
+                <span class="about__stat-label">Happy Clients</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section__title" data-animate>Get In Touch</h2>
+        <p class="section__subtitle" data-animate>Have a project in mind? Let's create something great together.</p>
+        
+        <!-- Quick contact: WhatsApp - opens chat directly -->
+        <div class="contact__quick" data-animate>
+          <a href="https://wa.me/256776945783" target="_blank" rel="noopener noreferrer" class="contact__whatsapp" aria-label="Chat on WhatsApp">
+            <span class="contact__whatsapp-icon">📱</span>
+            <span>+256 776 945 783</span>
+            <span class="contact__whatsapp-hint">— Chat on WhatsApp</span>
+          </a>
+        </div>
+        
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="contact-form__group">
+            <label for="name" class="contact-form__label">Name <span class="required">*</span></label>
+            <input type="text" id="name" name="name" class="contact-form__input" placeholder="Your name" required autocomplete="name">
+            <span class="contact-form__error" id="nameError"></span>
+          </div>
+          <div class="contact-form__group">
+            <label for="email" class="contact-form__label">Email <span class="required">*</span></label>
+            <input type="email" id="email" name="email" class="contact-form__input" placeholder="your@email.com" required autocomplete="email">
+            <span class="contact-form__error" id="emailError"></span>
+          </div>
+          <div class="contact-form__group">
+            <label for="subject" class="contact-form__label">Subject</label>
+            <input type="text" id="subject" name="subject" class="contact-form__input" placeholder="Project inquiry" autocomplete="off">
+          </div>
+          <div class="contact-form__group">
+            <label for="message" class="contact-form__label">Message <span class="required">*</span></label>
+            <textarea id="message" name="message" class="contact-form__input contact-form__textarea" placeholder="Tell me about your project..." rows="5" required></textarea>
+            <span class="contact-form__error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <p class="footer__copyright">© 2025 Yvonne Mbabazi. All rights reserved.</p>
+        <div class="footer__links">
+          <a href="https://wa.me/256776945783" target="_blank" rel="noopener noreferrer" class="footer__link" aria-label="WhatsApp">WhatsApp</a>
+          <a href="https://mengohospital.org" target="_blank" rel="noopener noreferrer" class="footer__link">Mengo Hospital</a>
+          <a href="#" class="footer__link" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" class="footer__link" aria-label="GitHub">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
